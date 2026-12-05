@@ -1,0 +1,1 @@
+alert tcp any any -> any any (msg:"EXPERIMENT SYN ACK Detection"; flags:SA; sid:1000100; rev:1;)

@@ -1,0 +1,15 @@
+{
+    "total_packets": 764137,
+    "logged_packets": 0,
+    "matched_packets": 0,
+    "unmatched_packets": 0,
+    "true_positives": 0,
+    "false_positives": 0,
+    "true_negatives": 121621,
+    "false_negatives": 642516,
+    "accuracy": 0.15916124988058425,
+    "precision": null,
+    "recall": 0.0,
+    "f1_score": 0.0,
+    "matching_complete": true
+}

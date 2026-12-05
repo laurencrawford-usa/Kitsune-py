@@ -1,0 +1,1 @@
+alert tcp any any <> any [23,2323] (msg:"EXPERIMENT Mirai Telnet Activity"; sid:1000300; rev:1;)

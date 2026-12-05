@@ -1,0 +1,1 @@
+alert tcp any any -> any any (msg:"EXPERIMENT TCP SYN Scan"; flags:S; sid:1000200; rev:1;)

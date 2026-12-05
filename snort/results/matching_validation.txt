@@ -1,0 +1,21 @@
+
+=== syn_dos ===
+Logged packets: 1726
+Unique logged keys: 1726
+Duplicate logged keys: 0
+Ambiguous original keys: 0
+Unmatched logged keys: 0
+
+=== os_scan ===
+Logged packets: 65542
+Unique logged keys: 65542
+Duplicate logged keys: 0
+Ambiguous original keys: 0
+Unmatched logged keys: 0
+
+=== mirai ===
+Logged packets: 17884
+Unique logged keys: 17884
+Duplicate logged keys: 0
+Ambiguous original keys: 0
+Unmatched logged keys: 0

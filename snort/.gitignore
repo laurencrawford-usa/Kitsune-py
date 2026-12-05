@@ -1,0 +1,20 @@
+# Raw network captures
+*.pcap
+*.pcapng
+*.pcap.gz
+snort.log.*
+
+# Raw alert and execution logs
+alert
+*.alert
+run.log
+
+# Large datasets
+*_dataset.csv
+*_labels.csv
+*.zip
+
+# Python temporary files
+__pycache__/
+*.pyc
+.venv/

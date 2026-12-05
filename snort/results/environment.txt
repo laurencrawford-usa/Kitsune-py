@@ -1,0 +1,192 @@
+=== SOFTWARE VERSIONS ===
+
+   ,,_     -*> Snort! <*-
+  o"  )~   Version 2.9.20 GRE (Build 82)
+   ''''    By Martin Roesch & The Snort Team: http://www.snort.org/contact#team
+           Copyright (C) 2014-2022 Cisco and/or its affiliates. All rights reserved.
+           Copyright (C) 1998-2013 Sourcefire, Inc., et al.
+           Using libpcap version 1.10.6 (64-bit time_t, with TPACKET_V3)
+           Using PCRE version: 8.45 2021-06-15
+           Using ZLIB version: 1.3.1
+
+TShark (Wireshark) 4.6.4.
+
+Copyright 1998-2026 Gerald Combs <gerald@wireshark.org> and contributors.
+Licensed under the terms of the GNU General Public License (version 2 or later).
+This is free software; see the file named COPYING in the distribution. There is
+NO WARRANTY; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
+Compile-time info:
+ Bit width: 64-bit
+  Compiler: GCC 15.2.0
+      GLib: 2.87.3
+ With:
+  +brotli                      +MaxMind
+  +Gcrypt 1.12.0               +nghttp2 1.68.0
+  +GnuTLS 3.8.12 and PKCS#11   +nghttp3 1.12.0
+  +Kerberos (MIT)              +PCRE2 10.46 2025-08-27
+  +libnl 3                     +POSIX capabilities (Linux)
+  +libpcap                     +Snappy 1.2.2
+  +libsmi 0.4.8                +xxhash 0.8.3
+  +libxml2 2.15.1              +zlib 1.3.1
+  +Lua 5.4.8                   +Zstandard 1.5.7
+  +LZ4 1.10.0
+ Without:
+  -zlib-ng
+
+Runtime info:
+      OS: Linux 7.0.0-38-generic
+     CPU:
+  Memory: 3378 MB of physical memory
+    GLib: 2.88.0
+  Locale: LC_TYPE=en_US.UTF-8
+ Plugins: supported, 0 loaded
+ With:
+  +brotli 1.2.0
+  +c-ares 1.34.6
+  +Gcrypt 1.12.0
+  +GnuTLS 3.8.12
+  +libpcap 1.10.6 (64-bit time_t, with TPACKET_V3)
+  +libsmi 0.4.8
+  +LZ4 1.10.0
+  +nghttp2 1.68.0
+  +nghttp3 1.12.0
+  +PCRE2 10.46 2025-08-27
+  +xxhash 803
+  +zlib 1.3.1
+  +Zstandard 1.5.7
+Python 3.14.4
+
+=== INSTALLED RULE HASHES ===
+04b5cec43618b2fa1a2178d989c49bfbb073364b93203a0db069cfd2cd77d408  /etc/snort/rules/pua-p2p.rules
+064aeb9f959ec76e08cb61cffc7ce8cd3fcaa4a909e72c5b30d3046cb70680df  /etc/snort/rules/community.rules
+08429137e652d9517e2825c713837b37d51a99bf9d18498708f319f3ebf66a4f  /etc/snort/rules/exploit-kit.rules
+0a8921bddaedbc8b9530fec9c9e3b223b4ff38437a0812e3688da9413d59cd6f  /etc/snort/rules/indicator-obfuscation.rules
+0cfc5659fc804e9cfd2f9bbe13c91b44461cc80e6d28a5b073129330132c2c58  /etc/snort/rules/file-multimedia.rules
+0fa6624d703f74eaf5bed5c6612f386582c869919fe249623f5cecdaa1e813a7  /etc/snort/rules/bad-traffic.rules
+12fcea34509be82534b76cbf79de581fffd2beee401a21ba03f4948ce5d4ac65  /etc/snort/rules/protocol-pop.rules
+137129559aaf4d66e61f6352afc50ed9eb28d2d7e1ff43d3d126cfd34ebc5116  /etc/snort/rules/browser-webkit.rules
+168b0115f85b0c49883c8155962851da777a291a10f387836b4d044dd3d03fa9  /etc/snort/rules/local.rules
+1690f9e02d9c4a378b4e59ee284dd2f18679735b9422d256e7ae4fe40f23d580  /etc/snort/rules/phishing-spam.rules
+18631c43218969461f69734f1f861b3f2c7aed18613cc559d607bdd39d48ea9e  /etc/snort/rules/chat.rules
+18783a461b97db3aa9307b40c7b1eb31030d7ec3c76ae05bd50106ad3bc137ba  /etc/snort/rules/os-solaris.rules
+19f5462b5a620e910a9e8b8c200a261396fcc7023208a6ccf6fea82f0034f254  /etc/snort/rules/protocol-ftp.rules
+1a0e677aa4752b544c8d463ff38e7dfeb4a725c3267a26104066e0af82fe7f28  /etc/snort/rules/dns.rules
+1bcbf6d0c89b7d1f582a6f5eeddd3097a2b4badaa46fa1a9d747ff789edd0ec0  /etc/snort/rules/rservices.rules
+1e029017f2d312e2859b817ee131ea5c5e91899668c1f344d0b9631c1539e78d  /etc/snort/rules/web-cgi.rules
+2035fa1bbdd6c0cce861fbea8e44ba733bec38ca8f747ba855b3c81ab6089b12  /etc/snort/rules/info.rules
+21c7ac7c878a053b4da8788a76e0b3dcb470e56a2105920c662242a5c6184748  /etc/snort/rules/smtp.rules
+23fa81e245ebe07dcdb0bba457dbc56d621f87b3e994f87060800cf960660cdc  /etc/snort/rules/scan.rules
+245a423d9d588c5f225c4a6f5db2dd3dd321d90baec6c499f7562c9f3e542c5f  /etc/snort/rules/tftp.rules
+2994cc98538ecfa017a383764965c0f874e39377ef866c98cc462ee9d4d357e5  /etc/snort/rules/mysql.rules
+2b2444467080fada17d47f33155ac30d640ac8dd549d0b7aad923a593539e9d1  /etc/snort/rules/malware-backdoor.rules
+2c3a2e135399ceea2360034c8998da8d243c584ca3a3e196868d5b09542e1d37  /etc/snort/rules/web-php.rules
+2c3d42695e4c8b4e0ee014ae7e903f994df33d0e5b68c389351b8ed2c0177b42  /etc/snort/rules/voip.rules
+2cdcdfdbd64c239f1c875cb331d55fbcd8de618945b8e80a6ec52563955ec94b  /etc/snort/rules/web-coldfusion.rules
+2d5e89c76521ddfea8814f5033d7b3ed62a6b346527a68cbf7a738a36f970f43  /etc/snort/rules/file-image.rules
+2dde83cca033117c0774d738de70aae84ec1216b2f8a15bb6ad7ef96a5730aad  /etc/snort/rules/server-mysql.rules
+315a06ceaf070a3744e54abb06d5793f15f106338e0a053675e3d77c5df1450f  /etc/snort/rules/server-other.rules
+31f4c0bae69f51fafc528f0d88c9c6b4641dbe9f75fe2775eba505c719a524bd  /etc/snort/rules/protocol-imap.rules
+339b55ef649da61f63328c34b6cf6ae204ff7c2626682e60e706a2dedb83d381  /etc/snort/rules/os-windows.rules
+384ca602da61d692b466aa8f8911eead1b4d914745610e73ff6279f251d3060d  /etc/snort/rules/netbios.rules
+3ac93ae4db60e9de5c150d39a00717c90e1be99fa76863aab3b51f01813fc381  /etc/snort/rules/protocol-nntp.rules
+3db55a4f7af151568925cd6f3cb889644993dc9df313cf22cc28a66a6367aadd  /etc/snort/rules/icmp-info.rules
+3e035449d5bc067acc784de904e68f5f3fb19e5ba12c685049c25564041fb617  /etc/snort/rules/policy-multimedia.rules
+4353362e3c7d732e0a64d65a65d45b5a597a4f5ac2061da1b0325b82b8330668  /etc/snort/rules/file-pdf.rules
+475f531daf08e5a3e438e18b142eaace3762db3e3e529caa5d243fcdb5cb3515  /etc/snort/rules/indicator-shellcode.rules
+486890e3fec4d939db2a2e049a349d7113a986d03add0be2d0df5b1e7a5c83d5  /etc/snort/rules/file-flash.rules
+4b3068a76c24220c0ac0c894af3279964bef0fe237c2dea1ad95ffc5bd9bc096  /etc/snort/rules/ftp.rules
+4e50d0057819415d5f83f413bc892c24a010fe2ecae85445ceb1b90a9b8a9e6c  /etc/snort/rules/browser-firefox.rules
+4e7ebadfac8840a88261e294688957b04472cbd7926546ecf509e6d63a3d5fc5  /etc/snort/rules/protocol-telnet.rules
+50845ba420681da8213d7c03d667449c292acaa36fac2211da4cf5fd39675956  /etc/snort/rules/protocol-finger.rules
+53b164c2a1e280061ce4995bc41cb5e44633c2af9342e7c22db29e3d88a64c00  /etc/snort/rules/server-oracle.rules
+56f8a434395696ed101993b7bdcf949fad01e09320b094754ca49db30a965d9c  /etc/snort/rules/browser-chrome.rules
+584d0ba4278efd28e3002f150dace3aa1103a74549d5185c11329037a84697e7  /etc/snort/rules/protocol-voip.rules
+5868339ac4b914475e93f6b68722ac2053ec27d1419ae4d4e2b2704b1a1be157  /etc/snort/rules/spyware-put.rules
+588f56bebf5934bc2700109046bbe0dd88ab3c4b42fe419eb6f7aa29393fd836  /etc/snort/rules/content-replace.rules
+5bb526aa3563ba583e868d345867f159b0e436c632be02defa2131cd45c445ce  /etc/snort/rules/browser-plugins.rules
+5cf2012aff4473d09583056cf6c61991c5b644db78c0423662e3f2614d75bf81  /etc/snort/rules/multimedia.rules
+607a11eaa922e2a21a4746a92df79c4c1066d27828c2bc81ae47ad3fd7cd2b02  /etc/snort/rules/protocol-services.rules
+667fd355c213478d24cf6e712fe6fa9a013d27e720602a284726c6872fc302fb  /etc/snort/rules/policy-social.rules
+69127a987d25e38f9c8e5420306113426eb56248d0028aa4cbf15a886655a50b  /etc/snort/rules/blacklist.rules
+6941d352bb63a8bf5971031a24af982d615b7716596d6d3ba521e99bd0c9e41f  /etc/snort/rules/experimental.rules
+69cad3aab189c50e809c1b186caf049370ac8c5c0ad94bc0462afb3a86481f62  /etc/snort/rules/server-apache.rules
+69ea19a72f4545c03fbc6bcfed34136746ff30c2055f9154a72168dade9a29a6  /etc/snort/rules/pop3.rules
+6a20ecf5d1183daf84737c3f711b1ba973c2562a00072244c0cdfeb3b4ca1f2a  /etc/snort/rules/deleted.rules
+70612cd7d708d1de54fcd97e4cb2d2430eba3c006031085bbba33cd557ea0c77  /etc/snort/rules/server-mssql.rules
+71a7c85f3d6bfd147d0f6085f4182c281b7c5057183226098e3080c35b27e5a8  /etc/snort/rules/protocol-scada.rules
+72b60d3e421985507ec331c28fff6070d48bfddea14ffb6d43db8df5a7fe1296  /etc/snort/rules/web-misc.rules
+731f40ddae27b1bfdd22577c50ae483aebf4cfc7f06749c2dca2ff5e5e81e4bd  /etc/snort/rules/shellcode.rules
+7cc801de6d10faacb6440c975021ba947d15a6a3cfba2f5f2d6536432a86918e  /etc/snort/rules/malware-other.rules
+87e559c95c98d7c4091feb7397fe412dbe1d11ae42ba18ead8b4a1744be560bb  /etc/snort/rules/other-ids.rules
+8bda8b5df8c9363f9368086929cf1c7f8d352d693be2ac77dc03f5dcf2073046  /etc/snort/rules/browser-ie.rules
+8cf26fc369a6d9e6116ea36220b299531c52a03ae66a37860eca2c2914e8b60e  /etc/snort/rules/finger.rules
+8d53a6d6c38c93bf09d54f6bee8dd0d091b59a9db04d1b5843a6904e173ab42c  /etc/snort/rules/app-detect.rules
+8ec7ff7d440cbb539c297e30c7d3f7f644b48419e19e851ff304f1f38ae790dc  /etc/snort/rules/file-office.rules
+8f64bd9044c2a3a2ea290511df54e4bb26ce67ce9ae9733d256c22a06e1411d0  /etc/snort/rules/os-mobile.rules
+93ff970913cd3af7f45d71dbd7f9aa89d501e92e35dfc17cbbefa88526a34f30  /etc/snort/rules/os-other.rules
+9a2441bf60c093d8a870bb67e80835e4fa3b288cb9037bbe2fa4cbedfd5cb0bf  /etc/snort/rules/nntp.rules
+9a6fe26aa76dcc1ed1afb91fc79289d91af561d130745cf9d7cfc6f08951a8e8  /etc/snort/rules/protocol-snmp.rules
+9ac248894496f6f37576e1c9020ed05c4b2b6dd7c1ea9dbc511a2ba4a7bb3287  /etc/snort/rules/protocol-rpc.rules
+9ae89970e883bf0e1f66e5e90028ca0e7169e67737dec75d0d3f61965fea7977  /etc/snort/rules/backdoor.rules
+9b6f945bd1bf1710dde6a3df6d390dfafbe849da70dab96c759c5a54e148ec3b  /etc/snort/rules/browser-other.rules
+9bb85a408d18199b9b28cad0acb411de735c3f45a33b818b871d8b8f51393a17  /etc/snort/rules/server-iis.rules
+9edbc7c7f35278f3157b2b188139a2d0fa41d38f82cf2b918a43fb80980503cc  /etc/snort/rules/pua-toolbars.rules
+a27a54bf4e973d515dfa65b35c6771fb617c5ff948f8de377f19a3078cbeaa1f  /etc/snort/rules/imap.rules
+a2af65fe6366e1e525bfb6a09145c88182fcd8326ba79b6af3bc8fd7b5ad1d64  /etc/snort/rules/indicator-compromise.rules
+a626ed57f933c2be93f6a6192126a6d170e9e7b452d576f6ae0d39f758e7b66d  /etc/snort/rules/protocol-other.rules
+aaf342e26458ff0c83128c5d6c70bd67f95b66f625b7174ae8c8c1ea218d7fe3  /etc/snort/rules/x11.rules
+ab44c63c2c0f5d6f41d4563b0228fce55eebd68fee8f2ea80be516ac4b213749  /etc/snort/rules/snmp.rules
+ad818192f66e94801af5b4c5b78c071649d0b64c9b4bdc163ff3ade2e18d3f80  /etc/snort/rules/rpc.rules
+ae3b41ffc99b2bc115d703727d1a7f24c7da9d26ab09f9822491c433aa667978  /etc/snort/rules/misc.rules
+b3de2d064434272604820b678c3ffdf30fa96d52df7604df34b0523e3c1d2299  /etc/snort/rules/policy.rules
+b8087f53e3f7b14151cb1fe7d078564b49f1867bde90588496460e1303b7e00e  /etc/snort/rules/synack_test.rules
+b9faf56817f255cbcbc817d0262ca5c9487af3e0b62129000cbc95aa6930bcb9  /etc/snort/rules/dos.rules
+c081c4c7d6e27fe41f00f75da94b14d11c975136349a24b1be7a47d690c6e936  /etc/snort/rules/malware-cnc.rules
+c0c5bd6e51621c3d0b8ecf786ffa72a6f3080c94ef8aab33111824973f99e334  /etc/snort/rules/file-java.rules
+c2ccfaeda5b55524f60998ec141bcc5fc02d6eb487e2468c4001402355011be0  /etc/snort/rules/policy-spam.rules
+c6e25dfa8c557b049f9c43a3498ebd1062214893f7ec8fd97f38d9732cb3cae0  /etc/snort/rules/attack-responses.rules
+c9b493ff784a2dcd7d4e414c2e79ea4ccef1e7e2b313f735b578a3ad0f6f7f65  /etc/snort/rules/web-client.rules
+cdd8ef304e03095ac69bb24cbc7506b8733a4f843e544d2c27bed5ccf926b806  /etc/snort/rules/botnet-cnc.rules
+cddaa97a7237b5472c2ff9553d391a8187db6ebfd7af4034288b55adfa4ab900  /etc/snort/rules/ddos.rules
+d105ca7df3871b7c464bd6f3207a21a2514c0ff3b902c9fc448f28b2fa6cbf9f  /etc/snort/rules/server-mail.rules
+d201f33d3956ccef1901e3212c66b116d0dcc5e11efff51c09129fbd2e553858  /etc/snort/rules/malware-tools.rules
+d24d98dab678635987f5fbbc7ce779a46fadb499e9d33572d2ae049c8bb89867  /etc/snort/rules/scada.rules
+d29406ef9903b48bb259811a726da3a9219f71e224c595389648142e426a153d  /etc/snort/rules/file-executable.rules
+d327c09118eedc4db60ee9e18cf367e957d47211f4f665e0a834dd6355d1b311  /etc/snort/rules/pop2.rules
+d61947ac6907526ae2b4588bcdd87545ee8106525461f55caed0738ec6dd7c9d  /etc/snort/rules/p2p.rules
+d6460aa2c64edc43deb3645738ba8fee5cd6c8ddf1c06a2750e6da5cd7c47c50  /etc/snort/rules/file-identify.rules
+d7e54b2f78d980ee7a79a9d150ba5a20e8efec4a7c2ee6dcae756ef8f5cab8d1  /etc/snort/rules/exploit.rules
+d8fc0390e45d329b3fb99428e6ae3e8e2ed1cbc8caea65391c49d7e4f6c72172  /etc/snort/rules/protocol-tftp.rules
+d92eac54bb6c3a136be357e672e2b1708067b4556d920c765541384636d3c885  /etc/snort/rules/os-linux.rules
+da99da1ba7226ab866b1639df0c6d74f9292f2e40e5d34d0dc60a8fd7e07f067  /etc/snort/rules/policy-other.rules
+deda78a9af1b0dc6be7eba73a25bdbdaf5928caedc8af13eea1174156f389faa  /etc/snort/rules/sql.rules
+dee506c974acd65450fd1422f4c7f6163addf55b3cf887be49482e19e1b69fd7  /etc/snort/rules/oracle.rules
+e375fc91b97e9282aa362c011841a6d5b32cd8885a97be37698bf75dd63ff595  /etc/snort/rules/pua-adware.rules
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  /etc/snort/rules/black_list.rules
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  /etc/snort/rules/white_list.rules
+e4995ae92ff2b4803324e4197edefc2ccd650e0784905943f6af4a477267acde  /etc/snort/rules/server-samba.rules
+e6242fa50526a7f8dbb45a374912f11d34d2ddb3767a92b7cac8920b3870d6f6  /etc/snort/rules/pua-other.rules
+e87b475f3625ee637741d3f32d3a5c3bccae5eb3e541a39b04185617c3104e3f  /etc/snort/rules/specific-threats.rules
+ea2cd08545897783f0cb7bccb10fa14a0307c379a91eb23a6e492e4bce1a84b0  /etc/snort/rules/protocol-icmp.rules
+eb902be09986918f12627e596cc5ea2b90abd33ee05a7f21f80a521c9ab8f1a2  /etc/snort/rules/file-other.rules
+ee2a8fad7e4be1d318dcee8f492cfa2bc662c1f8d11fb4a14f66e4b0b28c9fcc  /etc/snort/rules/icmp.rules
+eee6e4667c95911ffab1c31cf940bd32bae8102a8bffda1b44dff4ca87c6da36  /etc/snort/rules/indicator-scan.rules
+eeea11ff053aa17b31a963a4e3d7bb65e956b6e3ce096d2041bb0d036da7ecaf  /etc/snort/rules/web-frontpage.rules
+f1d9128553c7d412d67f6fe88dc2f8a9fd79ec8bd83d22fb2b945e6700bb661a  /etc/snort/rules/telnet.rules
+f2294bf8e6a6db8d31709f19498a311c310ebbbc7643244efbe0edd92ed0e142  /etc/snort/rules/virus.rules
+f3027bf216e2bcd637e80eaac28e02c277675bfef3018c18fc07237481762a01  /etc/snort/rules/web-attacks.rules
+f5a500d3faa024c11fb545c2477ca9ca2336e74317688a19ee848e3574d9b5d6  /etc/snort/rules/protocol-dns.rules
+f8b424c96e3593f5450ed8011f9e8926e63430226c7668c9031fb26b60d4857d  /etc/snort/rules/web-iis.rules
+fb761638a34ec4b4956aca2eec5e8c64d7942a17e19025d7af14c8944487a5c5  /etc/snort/rules/server-webapp.rules
+fe705bb706c044bc86bd81f9b30b5146ec62aefdbaa89b408891c35d27f335fa  /etc/snort/rules/web-activex.rules
+
+=== CONFIGURATION HASHES ===
+c86dc18db8b253bf2af9bf2890c40a52268d78175ba1b20bc5dee85a1adb046f  snort/config/arp_mitm_custom.conf
+11d6a9bf8f8fa60cca3c5e05de7bfb7e5eaf95a59c1db6ca9f79b9eac5aad20b  snort/config/baseline_benchmark.conf
+de91175db0a0be990ec2ca143215d4bdd43b1fd85cdbc6e99b45213f640b36df  snort/config/baseline.conf
+e0cfa030bc99c3f9145994b13eb6596114051c218f430b379983e46920073481  snort/config/custom_benchmark.conf
+e3201b1377a21b41fd77f3a53ed3582e7e02b5c13d2c1ef5115717c3dac2e5f2  snort/config/custom.conf
+e517581501d3628e921b666f95e8672e2ccf2100c652a94ca6be01107d3cf3ce  snort/config/mirai_custom.conf
+2c0e7b7d7d563d33f19d355ffbbf908653a3605e4e5bd32077f521ed38d70ed7  snort/config/original-snort.conf
+7e20bcf1c6da860ebf89d74ed1ea3a60fade5ef90326299a4e0d37159cc15a4a  snort/config/os_scan_custom.conf
